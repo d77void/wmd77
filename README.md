@@ -111,6 +111,16 @@ the wallpaper still comes from `startup.sh`.
 `setxkbmap`) and the key repeat delay and rate (with `xset r rate`); only
 what you set is touched.
 
+The scratchpad uses the terminal in `[apps]` when it is `st`, `xterm`,
+`uxterm`, `urxvt`, `alacritty` or `kitty`, and `st` otherwise. `[scratchpad]`
+gives it a command of its own, with the class of its window:
+
+```toml
+[scratchpad]
+command = "xterm -name Notes -e vim"
+class = "Notes"
+```
+
 `[bar]` is wmd77's own: `enable = false` drops the built-in bar, and
 `reserve_top` keeps room at the top of the screen for an external bar
 started from `startup.sh`.

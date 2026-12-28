@@ -41,6 +41,15 @@
 # startup_script may start with ~/ for a script in your home directory.
 # startup_script = "/etc/xdg/wmd77/startup.sh"
 
+# ── Scratchpad ───────────────────────────────────────────────────────────
+# The terminal that M-s shows and hides: the one in [apps], when it is st,
+# xterm, uxterm, urxvt, alacritty or kitty, and st otherwise. To run another
+# command, set it here. class is how wmd77 knows its window (either half of
+# WM_CLASS), so the command has to set it too.
+[scratchpad]
+# command = "xterm -name Notes -e vim"
+# class = "Notes"
+
 # ── Window rules ─────────────────────────────────────────────────────────
 # Which window class opens on which tag. wmd77 has no built-in rules; a
 # second rule for the same class replaces the first one's workspace.

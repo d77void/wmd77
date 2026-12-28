@@ -49,7 +49,7 @@ fn main() -> Result<()> {
     info!(theme = %theme.name, bar = user.bar.enable, "loaded configuration");
 
     // Create scratchpad
-    let (nsp_terminal, toggle_terminal) = scratchpads::create_terminal_scratchpad();
+    let (nsp_terminal, toggle_terminal) = scratchpads::create_terminal_scratchpad(&user.scratchpad);
 
     // Build configuration
     let config = config::build_config(&user, !restarted);
